@@ -2,7 +2,9 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/cbc/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/cbc/favicon.svg?v=2" />
+    <link rel="shortcut icon" href="/cbc/favicon.svg?v=2" />
+    <meta name="theme-color" content="#002395" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Classic Brand Co. — Premium Embroidery, DTG Printing & Custom Labeling. Where Precision Meets Premium." />
     <meta property="og:title" content="Classic Brand Co." />
@@ -24,10 +26,9 @@
         if (redirect && redirect !== location.href) {
           history.replaceState(null, null, redirect);
         }
-        // Also handle ?p= encoded path from 404.html
         var p = new URLSearchParams(window.location.search).get('p');
         if (p) {
-          var newUrl = '/' + decodeURIComponent(p);
+          var newUrl = '/cbc/' + decodeURIComponent(p).replace(/^\\//, '');
           history.replaceState(null, null, newUrl);
         }
       })();
