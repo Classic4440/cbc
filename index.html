@@ -28,7 +28,7 @@
         }
         var p = new URLSearchParams(window.location.search).get('p');
         if (p) {
-          var newUrl = '/cbc/' + decodeURIComponent(p).replace(/^\\//, '');
+          var newUrl = '/' + decodeURIComponent(p);
           history.replaceState(null, null, newUrl);
         }
       })();
